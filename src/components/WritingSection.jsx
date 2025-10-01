@@ -8,14 +8,16 @@ const writings = [
     title: "How I built my own B2B SaaS app in 2 weeks",
     description:
       "A comprehensive guide on my journey creating a full stack app in Shopify App Store and acquiring paid users.",
-    image: ss1 ,
+    image: ss2 ,
+    src:'https://medium.com/@sakshamsahore/how-i-built-and-launched-a-b2b-saas-product-for-ecommerce-stores-successfully-fa33c5b0acc9'
   },
   {
     id: 2,
     title: "Why you shouldn't run a Shopify store in India",
     description:
       "I've been working around Shopify for about 2 years now, this is my take on why there are such less Shopify stores from India.",
-    image: ss2,
+    image: ss1,
+    src:'https://medium.com/@sakshamsahore/why-operating-a-shopify-store-in-india-is-a-fools-errand-0f81b61362be'
   },
 ];
 
@@ -37,14 +39,18 @@ const WritingSection = () => {
             key={item.id}
             className="flex items-start space-x-4 bg-white p-4 rounded-lg"
           >
+         
             <img
               src={item.image}
               className="w-16 h-16 object-cover rounded-md"
             />
             <div>
+            <a href={item.src} target="_blank">
               <p className="font-semibold underline text-sm font-medium">{item.title}</p>
+              </a>
               <p className="text-gray-600">{item.description}</p>
             </div>
+           
           </div>
         ))}
       </div>
