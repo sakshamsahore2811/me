@@ -17,12 +17,12 @@ export default function Intro() {
       <div>
         <h1 className="text-md font-bold text-gray-900  pb-2">Saksham Sharma</h1>
         <p className=" text-gray-500 pb-2">
-          Solving problems and growing D2C businesses at{" "}
+          Building{" "}
           <a
             href="https://www.loopwork.co/"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline text-gray-900 hover: text-gray-900"
+            className="underline text-gray-900 hover: text-gray-900 font-medium"
           >
             Loop Subscriptions
           </a>{" "}

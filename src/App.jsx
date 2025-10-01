@@ -5,6 +5,7 @@ import './App.css'
 import React from "react";
 import Intro from './components/Intro';
 import Career from './components/Career';
+import WritingSection from './components/WritingSection';
 
 function App() {
   
@@ -13,6 +14,7 @@ function App() {
     <>
       <Intro/>
       <Career/>
+      <WritingSection/>
     </>
   )
 }

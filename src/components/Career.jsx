@@ -69,7 +69,7 @@ export default function Career() {
 </span><h2>Career</h2></div>
         </div>
 
-        <ul className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <ul className="grid grid-cols-1 sm:grid-cols-2">
           {items.map((item, idx) => (
             <li key={idx} className="flex items-start space-x-4 p-4 transition ">
               {/* Logo Image */}
@@ -77,7 +77,7 @@ export default function Career() {
                 <img
                   src={item.logoSrc}
                   alt={item.companyName}
-                  className="w-64 h-20 rounded-md object-contain"
+                  className="w-48 h-20 rounded-lg object-contain"
                 />
               </a>
 
