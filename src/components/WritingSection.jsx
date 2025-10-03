@@ -7,7 +7,7 @@ const writings = [
     id: 1,
     title: "How I built my own B2B SaaS app in 2 weeks",
     description:
-      "A comprehensive guide on my journey creating a full stack app in Shopify App Store and acquiring paid users.",
+      "A comprehensive guide on my journey creating a full stack app in Shopify App Store and acquiring paying users.",
     image: ss2 ,
     src:'https://medium.com/@sakshamsahore/how-i-built-and-launched-a-b2b-saas-product-for-ecommerce-stores-successfully-fa33c5b0acc9'
   },

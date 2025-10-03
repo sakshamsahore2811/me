@@ -29,7 +29,12 @@ export default function Intro() {
           in Gurugram.
         </p>
         <p className=" text-gray-500 pb-2">
-          Previous: Intern @ <span className="font-medium">    <a
+          Previous: Built <span className="font-medium"> <a
+            href="https://www.forgecommerce.net/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline text-gray-900 hover: text-gray-900 "
+          >Forge Commerce</a></span>, Intern @ <span className="font-medium">    <a
             href="https://oabco.in/"
             target="_blank"
             rel="noopener noreferrer"

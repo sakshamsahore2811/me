@@ -6,6 +6,7 @@ import React from "react";
 import Intro from './components/Intro';
 import Career from './components/Career';
 import WritingSection from './components/WritingSection';
+import ProjectsSection from './components/ProjectsSection';
 
 function App() {
   
@@ -15,6 +16,7 @@ function App() {
       <Intro/>
       <Career/>
       <WritingSection/>
+      <ProjectsSection/>
     </>
   )
 }
