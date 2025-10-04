@@ -1,11 +1,12 @@
 import React from "react";
+import techNotes from "../assets/techNotes.jpeg"
 
 const projects = [
   {
     title: "Tech Notes",
     description:
-      "End-to-end ticket management system with user authentication, scalable design, made using MERN stack.",
-    img: "/images/resume.png",
+      "End-to-end ticket management system with user authentication, authorisation, CRUD operations, made using MERN stack.",
+    img: techNotes,
     link: "https://www.github.com/sakshamsahore2811/technotes"
   },
   {
